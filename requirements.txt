@@ -5,3 +5,5 @@ pyomo
 highspy
 jupyter
 requests
+entsoe-py
+python-dotenv
